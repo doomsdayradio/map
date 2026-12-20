@@ -6,7 +6,7 @@ Die Karte ist unter [doomsday.radio/story/map](https://doomsday.radio/story/map/
 
 ## Die Doomsday-Welt
 
-**Doomsday Radio ist eine Sendestation aus dem Jahr 2222** — Radio, Geschichten
+**Doomsday Radio ist unserer Zeit 195 Jahre voraus** — Radio, Geschichten
 und Signale aus einer Zukunft, die noch verhindert werden kann. Ein unabhängiges
 Online-Radio als zusammenhängende Welt: automatisierte Sendungen, Musik,
 Hörspiele, Spiele und Werkzeuge. Jede Komponente ist ein eigener Sender im
