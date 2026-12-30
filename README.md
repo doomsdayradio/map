@@ -2,7 +2,7 @@
 
 Eine interaktive Karte der Doomsday-Welt. Sie stellt das Kartenraster als SVG dar und zeigt Landschaften, Fraktionen, Orte und Handelsrouten.
 
-Die Karte ist unter [doomsday.radio/story/map](https://doomsday.radio/story/map/) erreichbar.
+Die Karte ist unter [doomsday.radio/map](https://doomsday.radio/map/) erreichbar.
 
 ## Die Doomsday-Welt
 
