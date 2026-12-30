@@ -147,6 +147,7 @@ const POI_LORE_LINKS = {
   Archivkuppe: "/lore/Orte/Zonen/Archivkuppe.html",
   "Messingmarkt 9": "/lore/Orte/Handelsposten/Messingmarkt-9.html",
   "Frostwerk 9": "/lore/Orte/Zonen/Frostwerk-9.html",
+  "Doomsday Radio": "/lore/Orte/Sonstiges/Doomsday-Radiosender.html",
   "Die Orgel": "/lore/Orte/Zonen/Die-Orgel.html",
   "Chaos-Kapelle": "/lore/Orte/Handelsposten/Chaos-Kapelle.html",
   "Der Hafen": "/lore/Orte/Zonen/Der-Hafen.html",

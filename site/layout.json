@@ -407,6 +407,13 @@
       "note": "eisiges Logistikzentrum"
     },
     {
+      "type": "faction",
+      "name": "Doomsday Radio",
+      "x": 75,
+      "y": 10,
+      "note": "Sendestation auf dem höchsten Kamm"
+    },
+    {
       "type": "zone",
       "name": "Die Orgel",
       "x": 33,
