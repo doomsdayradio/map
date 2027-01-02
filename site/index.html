@@ -2,6 +2,10 @@
 <html lang="de">
   <head>
     <meta charset="utf-8" />
+    <script>
+      // Bunny liefert /map ohne Umleitung aus; dann laufen die relativen Pfade ins Leere.
+      if (location.pathname === "/map") location.replace("/map/" + location.search + location.hash);
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Doomsday ASCII Vektor-Karte</title>
     <meta name="theme-color" content="#1b1613" />
